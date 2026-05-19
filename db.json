@@ -1,0 +1,212 @@
+{
+  "suppliers": [
+    {
+      "id": "1",
+      "name": "ООО БьютиСырьё",
+      "country": "Россия",
+      "email": "sales@beautyraw.ru",
+      "phone": "+7 (999) 111-22-33",
+      "rating": 4.7
+    },
+    {
+      "id": "2",
+      "name": "AromaChem GmbH",
+      "country": "Германия",
+      "email": "contact@aromachem.de",
+      "phone": "+49 30 000 000",
+      "rating": 4.4
+    }
+  ],
+  "categories": [
+    {
+      "id": "1",
+      "name": "Уход за лицом"
+    },
+    {
+      "id": "2",
+      "name": "Уход за телом"
+    },
+    {
+      "id": "3",
+      "name": "Волосы"
+    },
+    {
+      "id": "4",
+      "name": "Макияж"
+    }
+  ],
+  "products": [
+    {
+      "sku": "SHM-101",
+      "name": "Шампунь \"Баланс и блеск\"",
+      "unit": "шт",
+      "price": 520,
+      "stock": 85,
+      "active": true,
+      "categoryId": 3,
+      "supplierId": 4,
+      "id": "2"
+    },
+    {
+      "id": "3",
+      "sku": "CRM-002",
+      "name": "Крем для лица \"Увлажняющий\" (лаванда)",
+      "categoryId": 1,
+      "unit": "шт",
+      "price": 790,
+      "stock": 60,
+      "supplierId": 1,
+      "active": true
+    },
+    {
+      "id": "4",
+      "sku": "SCR-201",
+      "name": "Скраб для тела \"Кокос\" (соль)",
+      "categoryId": 2,
+      "unit": "шт",
+      "price": 490,
+      "stock": 45,
+      "supplierId": 1,
+      "active": true
+    },
+    {
+      "id": "5",
+      "sku": "SCR-202",
+      "name": "Скраб для тела \"Кофе\" (соль)",
+      "categoryId": 2,
+      "unit": "шт",
+      "price": 490,
+      "stock": 38,
+      "supplierId": 1,
+      "active": true
+    },
+    {
+      "id": "6",
+      "sku": "SCR-203",
+      "name": "Скраб для тела \"Грейпфрут\" (соль)",
+      "categoryId": 2,
+      "unit": "шт",
+      "price": 490,
+      "stock": 52,
+      "supplierId": 1,
+      "active": true
+    },
+    {
+      "id": "7",
+      "sku": "GLS-301",
+      "name": "Блеск для губ \"Розовый 01\"",
+      "categoryId": 4,
+      "unit": "шт",
+      "price": 420,
+      "stock": 70,
+      "supplierId": 2,
+      "active": true
+    },
+    {
+      "id": "8",
+      "sku": "GLS-302",
+      "name": "Блеск для губ \"Розовый 02\"",
+      "categoryId": 4,
+      "unit": "шт",
+      "price": 420,
+      "stock": 64,
+      "supplierId": 2,
+      "active": true
+    },
+    {
+      "id": "9",
+      "sku": "GLS-303",
+      "name": "Блеск для губ \"Розовый 03\"",
+      "categoryId": 4,
+      "unit": "шт",
+      "price": 420,
+      "stock": 58,
+      "supplierId": 2,
+      "active": true
+    },
+    {
+      "id": "10",
+      "sku": "GLS-304",
+      "name": "Блеск для губ \"Прозрачный\"",
+      "categoryId": 4,
+      "unit": "шт",
+      "price": 420,
+      "stock": 80,
+      "supplierId": 2,
+      "active": true
+    },
+    {
+      "id": "11",
+      "sku": "GLS-305",
+      "name": "Блеск для губ \"Коричневый\"",
+      "categoryId": 4,
+      "unit": "шт",
+      "price": 420,
+      "stock": 41,
+      "supplierId": 2,
+      "active": true
+    },
+    {
+      "id": "12",
+      "sku": "SHM-102",
+      "name": "Шампунь \"Восстановление\"",
+      "categoryId": 3,
+      "unit": "шт",
+      "price": 520,
+      "stock": 55,
+      "supplierId": 2,
+      "active": true
+    },
+    {
+      "id": "13",
+      "sku": "MSK-401",
+      "name": "Маска для волос \"Глубокое питание\"",
+      "categoryId": 3,
+      "unit": "шт",
+      "price": 590,
+      "stock": 34,
+      "supplierId": 2,
+      "active": true
+    },
+    {
+      "id": "15",
+      "sku": "SPR-501",
+      "name": "Спрей для волос \"Термозащита\"",
+      "categoryId": 3,
+      "unit": "шт",
+      "price": 450,
+      "stock": 22,
+      "supplierId": 2,
+      "active": true
+    }
+  ],
+  "deliveries": [
+    {
+      "id": "1",
+      "supplierId": 1,
+      "date": "2026-03-15",
+      "status": "received",
+      "items": [
+        {
+          "productId": 1,
+          "qty": 30,
+          "purchasePrice": 520
+        }
+      ]
+    },
+    {
+      "id": "2",
+      "supplierId": 2,
+      "date": "2026-03-29",
+      "status": "planned",
+      "items": [
+        {
+          "productId": 2,
+          "qty": 40,
+          "purchasePrice": 330
+        }
+      ]
+    }
+  ],
+  "$schema": "./node_modules/json-server/schema.json"
+}
